@@ -1,0 +1,31 @@
+fecha;producto;cantidad ;categoria
+19-06-2024;Coca Cola 1.5L;1;Bebidas
+17-03-2024;Pepsi 1.5L;5;Bebidas
+13-01-2024;Sprite 1.5L;5;Bebidas
+27-02-2024;Fanta Naranja 1.5L;2;Bebidas
+11-06-2024;Agua Mineral 500ml;1;Bebidas
+05-05-2024;Jugo de Naranja 1L;4;Bebidas
+06-05-2024;Jugo de Manzana 1L;2;Bebidas
+06-01-2024;Energetica Nitro 500ml;2;Bebidas
+20-01-2024;Yerba Mate Suave 1kg;1;Abarrotes
+28-05-2024;Yerba Mate Intensa 1kg;2;Abarrotes
+10-04-2024;Cafe Molido 250g;5;Abarrotes
+28-06-2024;Te Negro 20 saquitos;4;Abarrotes
+24-01-2024;Te Verde 20 saquitos;2;Abarrotes
+18-04-2024;Leche Entera 1L;3;Lacteos
+27-06-2024;Leche Descremada 1L;1;Lacteos
+12-04-2024;Yogur Natural 200g;4;Lacteos
+17-02-2024;Queso Cremoso 500g;3;Lacteos
+11-06-2024;Queso Rallado 150g;5;Lacteos
+11-06-2024;Manteca 200g;4;Lacteos
+13-01-2024;Pan Lactal Blanco;5;Panaderia
+19-06-2024;Pan Lactal Integral;4;Panaderia
+08-05-2024;Medialunas de Manteca;2;Panaderia
+16-05-2024;Bizcochos Salados;4;Panaderia
+14-06-2024;Galletitas Chocolate;3;Panaderia
+30-04-2024;Galletitas Vainilla;1;Panaderia
+23-01-2024;Alfajor Triple;1;Panaderia
+25-02-2024;Alfajor Simple;2;Panaderia
+20-05-2024;Papas Fritas Clasicas 100g;1;Snack
+20-02-2024;Papas Fritas Onduladas 100g;2;Snack
+03-03-2024;Mani Salado 200g;4;Snack
