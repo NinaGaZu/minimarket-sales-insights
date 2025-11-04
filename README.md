@@ -1,20 +1,24 @@
-# Minimarket Sales Insights
+# Minimarket Data Insights
 
-This project analyzes sales data from a small minimarket to identify top-selling products and categories. It helps owners make data-driven decisions about inventory and restocking.
+A compact toolkit for small stores to **analyze sales** and **automate reports** using Python.
 
-## Features
-- Loads sales data from CSV
-- Shows top 5 best-selling products
-- Summarizes sales by category
-- Analyzes monthly sales trends
+## 📊 `analysis/sales_overview.py`
+- Full historical analysis
+- Top products & categories
+- Monthly trends
 
-## Technologies
+## 📅 `reports/weekly_report.py`
+- Generates a text report for the last 7 days
+- Highlights top sellers and key categories
+
+## 🛠️ Tech
 - Python
 - Pandas
 
-## How to Run
-1. Clone this repository
-2. Install pandas: `pip install pandas`
-3. Run: `python minimarket_sales_analysis.py`
+## ▶️ Run
+```bash
+# Overview
+python analysis/sales_overview.py
 
-*Made with focus, code, and quiet determination.*
+# Weekly report
+python reports/weekly_report.py
